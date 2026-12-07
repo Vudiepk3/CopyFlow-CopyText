@@ -1,0 +1,6 @@
+{
+  "name": "CopyFlow — Trình Sao Chép Tuần Tự",
+  "description": "Công cụ trình duyệt sao chép từng dòng tự động vào bộ nhớ tạm, hỗ trợ lưu danh sách và tiếp tục tại vị trí lần trước.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
